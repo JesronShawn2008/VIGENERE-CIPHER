@@ -155,3 +155,5 @@ int main() {
 
 
 ## RESULT
+
+Thus we were able to implement the Vigenere Cipher substitution technique using C program.
